@@ -1,0 +1,6 @@
+{
+  "name": "Project Risk",
+  "description": "A high-end, minimalist concept clothing brand and journal explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
